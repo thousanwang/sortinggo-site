@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>リリースノート — 倉庫名人 WMSGo</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .release-date { font-size: 0.8em; font-weight: normal; color: #888; margin-left: 10px; }
+    .release-divider { border: none; border-top: 1px solid #e0e0e0; margin: 28px 0; }
+  </style>
+</head>
+<body>
+  <!-- Generated from docs/operations/WMSGO_RELEASE_NOTES.md by mobile/tools/build-update-site.py. Do not edit. -->
+  <main>
+    <div class="container">
+      <div class="card">
+        <h2>v1.4.0 <span class="release-date">2026-12</span></h2>
+        <ul>
+          <li>新しいバージョンがあると、アプリ起動時にお知らせし更新内容を表示</li>
+          <li>バージョンが古すぎる場合は、最新バージョンへのアップデートをお願いします</li>
+        </ul>
+        <hr class="release-divider">
+        <h2>v1.3.7 <span class="release-date">2026-12</span></h2>
+        <ul>
+          <li>ホーム画面の名前を「倉庫名人 WMSGo」に変更</li>
+          <li>アプリが終了してしまう問題をいくつか修正</li>
+          <li>「入荷と同時に保管ロケーションへ入庫」では保管ロケーションの設定だけで済み、入荷仮置きは不要に</li>
+          <li>棚卸差異レポートに転記済みのブラインド棚卸を表示</li>
+          <li>棚卸を承認に回す前に、未入力の実棚数を通知</li>
+          <li>入荷数を変更すると超過入荷の警告が消えるように</li>
+          <li>過去在庫のマイナス確認は、警告があるときだけ表示</li>
+          <li>検索結果がないときにわかりやすく表示</li>
+          <li>DG ホスト接続時、スキャンで何が入力されたかを表示。連続スキャンではスキャン画面内に表示</li>
+          <li>行ごとの音声読み上げで行番号を読まず、明細から読み上げ</li>
+          <li>印刷のペアリングコードが拒否されたとき、新しいコードで再ペアリングするよう案内</li>
+          <li>長い作業名は文字を縮小して表示し、単語の途中で改行しないように</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
